@@ -10,7 +10,7 @@
 
 ## Hakkımda
 
-Marmara Üniversitesi Bilgisayar Programcılığı 2. sınıf öğrencisiyim.  
+Bilgisayar Mühendisliği öğrencisiyim.  
 Web geliştirme ve mobil uygulama üzerine projeler yapıyorum.  
 
 
@@ -28,7 +28,7 @@ Web geliştirme ve mobil uygulama üzerine projeler yapıyorum.
 [![Email](https://img.shields.io/badge/edanurkubat0@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:edanurkubat0@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edanurkubat)
 
-🎓 Marmara Üniversitesi — Bilgisayar Programcılığı
+🎓BSEU — Bilgisayar Mühendisliği
 
 
 
